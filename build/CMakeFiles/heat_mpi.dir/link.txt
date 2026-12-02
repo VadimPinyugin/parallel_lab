@@ -1,0 +1,3 @@
+C:\mingw64\bin\cmake.exe -E rm -f CMakeFiles\heat_mpi.dir/objects.a
+C:\mingw64\bin\ar.exe qc CMakeFiles\heat_mpi.dir/objects.a @CMakeFiles\heat_mpi.dir\objects1.rsp
+C:\mingw64\bin\c++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\heat_mpi.dir/objects.a -Wl,--no-whole-archive -o heat_mpi.exe -Wl,--out-implib,libheat_mpi.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\heat_mpi.dir\linkLibs.rsp

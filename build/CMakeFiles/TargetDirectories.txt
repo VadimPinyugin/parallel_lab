@@ -1,0 +1,6 @@
+A:/parallel_algorithms/build/CMakeFiles/heat_serial_o0.dir
+A:/parallel_algorithms/build/CMakeFiles/heat_serial_o3.dir
+A:/parallel_algorithms/build/CMakeFiles/heat_openmp.dir
+A:/parallel_algorithms/build/CMakeFiles/heat_mpi.dir
+A:/parallel_algorithms/build/CMakeFiles/edit_cache.dir
+A:/parallel_algorithms/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#1f2937}.small{font-size:14px}.axis{stroke:#374151;stroke-width:1.4}.grid{stroke:#d1d5db;stroke-width:1}.line{fill:none;stroke-width:2.5}</style>
+<text x="450.0" y="34" text-anchor="middle" font-size="22">Error of the explicit 2D scheme</text>
+<line class="grid" x1="105" y1="470.00" x2="865" y2="470.00"/>
+<text class="small" x="93" y="475.00" text-anchor="end">0</text>
+<line class="grid" x1="105" y1="390.00" x2="865" y2="390.00"/>
+<text class="small" x="93" y="395.00" text-anchor="end">5.234e-05</text>
+<line class="grid" x1="105" y1="310.00" x2="865" y2="310.00"/>
+<text class="small" x="93" y="315.00" text-anchor="end">0.0001047</text>
+<line class="grid" x1="105" y1="230.00" x2="865" y2="230.00"/>
+<text class="small" x="93" y="235.00" text-anchor="end">0.000157</text>
+<line class="grid" x1="105" y1="150.00" x2="865" y2="150.00"/>
+<text class="small" x="93" y="155.00" text-anchor="end">0.0002094</text>
+<line class="grid" x1="105" y1="70.00" x2="865" y2="70.00"/>
+<text class="small" x="93" y="75.00" text-anchor="end">0.0002617</text>
+<line class="grid" x1="105.00" y1="70" x2="105.00" y2="470"/>
+<text class="small" x="105.00" y="495" text-anchor="middle">32</text>
+<line class="grid" x1="358.33" y1="70" x2="358.33" y2="470"/>
+<text class="small" x="358.33" y="495" text-anchor="middle">64</text>
+<line class="grid" x1="611.67" y1="70" x2="611.67" y2="470"/>
+<text class="small" x="611.67" y="495" text-anchor="middle">128</text>
+<line class="grid" x1="865.00" y1="70" x2="865.00" y2="470"/>
+<text class="small" x="865.00" y="495" text-anchor="middle">256</text>
+<line class="axis" x1="105" y1="470" x2="865" y2="470"/>
+<line class="axis" x1="105" y1="70" x2="105" y2="470"/>
+<text x="450.0" y="535" text-anchor="middle" font-size="17">Grid intervals N</text>
+<text transform="translate(25 280.0) rotate(-90)" text-anchor="middle" font-size="17">max |u_num - u_exact|</text>
+<polyline class="line" stroke="#1565c0" points="105.00,99.63 358.33,376.73 611.67,446.64 865.00,464.16"/>
+<circle cx="105.00" cy="99.63" r="4" fill="#1565c0"/>
+<circle cx="358.33" cy="376.73" r="4" fill="#1565c0"/>
+<circle cx="611.67" cy="446.64" r="4" fill="#1565c0"/>
+<circle cx="865.00" cy="464.16" r="4" fill="#1565c0"/>
+<line x1="680" y1="70" x2="705" y2="70" stroke="#1565c0" stroke-width="3"/>
+<text class="small" x="711" y="75">max error</text>
+</svg>
